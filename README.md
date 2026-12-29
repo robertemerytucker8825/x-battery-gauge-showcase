@@ -6,6 +6,11 @@ See the battery levels of supported Xbox-compatible wireless controllers at a gl
 
 [Microsoft Store listing](https://apps.microsoft.com/detail/9NZW71TMSX4M?cid=github_xbg_showcase) — Windows 11, x64 PC. Check the listing for availability.
 
+## Video demonstrations
+
+- [Watch the full X Battery Gauge demo on YouTube](https://youtu.be/n54K04XjJDo)
+- [Watch the 29-second YouTube Short](https://youtube.com/shorts/Jln1Ds8IfPc)
+
 ## Features
 
 - Color-coded tray battery indicator with the selected controller's reading.
