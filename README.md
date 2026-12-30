@@ -18,6 +18,10 @@ See the battery levels of supported Xbox-compatible wireless controllers at a gl
 - Adjustable automatic refresh (2–60 seconds) and manual refresh.
 - Built-in pairing, setup and troubleshooting instructions via the tray menu.
 
+## Changelog
+
+- [Version history and release notes](CHANGELOG.md)
+
 ## Compatibility
 
 Designed for supported Xbox-compatible wireless controllers reporting battery data to Windows. Other detected wireless gamepads may show **Unavailable**. USB-only connections are not listed. A controller that disconnects from wireless while charging reappears when it reconnects.
